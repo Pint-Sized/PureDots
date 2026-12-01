@@ -11,7 +11,7 @@ in
 {
   stylix.targets.gtk.enable = true;
 
-  xdg.config."AdwSteamGtk/custom.css".text = # css
+  xdg.configFile."AdwSteamGtk/custom.css".text = # css
     ''
       * {
         font-family: "${userSettings.fontPropo}", sans-serif !important;

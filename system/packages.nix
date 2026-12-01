@@ -7,6 +7,18 @@
 {
   environment.systemPackages =
     (with pkgs; [
+      python3Packages.pywebview
+      python3Packages.pygobject3
+      gobject-introspection
+      gtk3
+      webkitgtk_4_1
+      wrapGAppsHook3
+      python3Packages.pywebview
+      python3Packages.pywebview
+      uv
+      gh
+      claude-code
+      (callPackage ../pkgs/claude-desktop.nix { })
       stremio-linux-shell
       rustc
       cargo
@@ -91,7 +103,7 @@
       python-lsp-server
     ]);
   programs = {
-    nix-l = {
+    nix-ld = {
       enable = true;
       libraries = with pkgs; [
         libsecret

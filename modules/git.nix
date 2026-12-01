@@ -1,6 +1,6 @@
 {
   programs.git = {
-    enable = true;
+    enable = false;
     settings = {
       user = {
         name = "Pint Sized";
