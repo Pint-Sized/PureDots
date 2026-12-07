@@ -1,3 +1,4 @@
+{ userSettings, ... }:
 {
   hardware = {
     graphics = {
@@ -6,5 +7,9 @@
     };
     xpadneo.enable = true;
     logitech.wireless.enable = true;
+    openrazer = {
+      enable = true;
+      users = [ "${userSettings.username}" ];
+    };
   };
 }

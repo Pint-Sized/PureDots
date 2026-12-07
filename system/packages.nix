@@ -7,6 +7,7 @@
 {
   environment.systemPackages =
     (with pkgs; [
+      ktx-tools
       python3Packages.pywebview
       python3Packages.pygobject3
       gobject-introspection

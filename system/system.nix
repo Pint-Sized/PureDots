@@ -97,6 +97,7 @@
       "networkmanager"
       "wheel"
       "docker"
+      "openrazer"
     ];
     isNormalUser = true;
     shell = pkgs.fish;
