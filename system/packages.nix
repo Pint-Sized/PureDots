@@ -7,6 +7,8 @@
 {
   environment.systemPackages =
     (with pkgs; [
+      openrazer-daemon
+      polychromatic
       ktx-tools
       python3Packages.pywebview
       python3Packages.pygobject3
