@@ -1,6 +1,7 @@
 {
   pkgs,
   pkgs-unstable,
+  inputs,
   userSettings,
   ...
 }:
@@ -21,7 +22,7 @@
       uv
       gh
       claude-code
-      (callPackage ../pkgs/claude-desktop.nix { })
+      inputs.nur.packages.${pkgs.system}.claude-desktop
       stremio-linux-shell
       rustc
       cargo

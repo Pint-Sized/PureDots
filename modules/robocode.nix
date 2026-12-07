@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 {
-  home.packages = [ (pkgs.callPackage ../pkgs/robocode.nix { jdk = pkgs.jdk; }) ];
+  home.packages = [ inputs.nur.packages.${pkgs.system}.robocode ];
 }
