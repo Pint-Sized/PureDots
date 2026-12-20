@@ -8,6 +8,7 @@
 {
   environment.systemPackages =
     (with pkgs; [
+      qbittorrent
       openrazer-daemon
       polychromatic
       ktx-tools
@@ -50,7 +51,6 @@
       discover-overlay
       emote
       fastfetch
-      fragments
       gnome-calculator
       gparted
       hunspell
