@@ -6,7 +6,7 @@
   };
   programs = {
     fish.functions = {
-      fish_greeting = "pokeget roselia --hide-name | fastfetch --file-raw -";
+      fish_greeting = "pokeget ivysaur --hide-name | fastfetch --file-raw -";
     };
   };
   home.file = {
