@@ -23,7 +23,7 @@
       uv
       gh
       claude-code
-      inputs.nur.packages.${pkgs.system}.claude-desktop
+      inputs.nur.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop
       stremio-linux-shell
       rustc
       cargo

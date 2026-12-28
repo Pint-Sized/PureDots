@@ -30,7 +30,7 @@
   };
 
   console.keyMap = "us";
-  documentation.man.generateCaches = false;
+  documentation.man.cache.enable = false;
 
   environment = {
     sessionVariables = {

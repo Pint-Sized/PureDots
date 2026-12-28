@@ -106,6 +106,6 @@ in
       '';
   };
   xdg.configFile."wlogout/icons".source = "${
-    inputs.nur.packages.${pkgs.system}.wlogout-icons
+    inputs.nur.packages.${pkgs.stdenv.hostPlatform.system}.wlogout-icons
   }/share/wlogout/icons";
 }

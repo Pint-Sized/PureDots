@@ -34,7 +34,10 @@
       pulse.enable = true;
     };
     udisks2.enable = true;
-    solaar = {
+  };
+  programs.solaar = {
+    enable = true;
+    userService = {
       enable = true;
       window = "hide";
     };
