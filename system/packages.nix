@@ -8,7 +8,6 @@
 {
   environment.systemPackages =
     (with pkgs; [
-      codex
       qbittorrent
       openrazer-daemon
       polychromatic
@@ -25,7 +24,6 @@
       gh
       claude-code
       inputs.nur.packages.${pkgs.system}.claude-desktop
-      inputs.nur.packages.${pkgs.system}.codex-desktop
       stremio-linux-shell
       rustc
       cargo
@@ -97,6 +95,7 @@
       zip
     ])
     ++ (with pkgs-unstable; [
+      chatgpt
       hyprpolkitagent
       lua
       nchat
