@@ -470,11 +470,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796656376,
-        "narHash": "sha256-wpGf33pDz9Qbv+oxmQ3A8UzBBeTiw/d043QejLTlFQc=",
+        "lastModified": 1798455862,
+        "narHash": "sha256-kUxBuEXHMsfsvT3g0a3sKgG7ygd9K1dgWggVJTlWjAg=",
         "owner": "the-pint-sized-powerhouse",
         "repo": "NUR",
-        "rev": "b4bcbe6a79fe26d1926dbd98504af26b90b06bba",
+        "rev": "c61e43eb4a194767aeb1eefcc70fb916987a62d3",
         "type": "github"
       },
       "original": {

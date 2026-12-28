@@ -24,6 +24,7 @@
       gh
       claude-code
       inputs.nur.packages.${pkgs.system}.claude-desktop
+      inputs.nur.packages.${pkgs.system}.codex-desktop
       stremio-linux-shell
       rustc
       cargo
